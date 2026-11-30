@@ -3,4 +3,4 @@ AI-powered intelligence and cyber threat investigation platform built with Pytho
 
 # Please note that SENTINEL utilises Public and authorised information only
 # Our principles focus on analytical intelligence, not surveillance
-# No information utilised has been unlawfully obtainedß
+# No information utilised has been unlawfully obtained
