@@ -46,10 +46,10 @@ Development tasks:
 - [x] Configure Python virtual environment.
 - [x] Establish initial project directories.
 - [x] Create initial Python entry point.
-- [ ] Configure Git version control workflow.
+- [x] Configure Git version control workflow.
 - [ ] Establish application architecture.
-- [ ] Implement application configuration.
-- [ ] Introduce basic logging and error handling.
+- [x] Implement application configuration.
+- [x] Introduce basic logging and error handling.
 
 **Deliverable:** A functioning Python application with a structured development environment.
 
@@ -62,7 +62,7 @@ Development tasks:
 
 Development tasks:
 
-- [ ] Integrate SQLite database.
+- [x] Integrate SQLite database.
 - [ ] Create investigation records.
 - [ ] Generate unique investigation reference numbers.
 - [ ] Store investigation titles and descriptions.
