@@ -255,3 +255,24 @@ Develop a substantial, independently built software application demonstrating pr
 **The objective is not simply to complete a programming project. It is to develop a fully functional application while progressively learning the technologies and engineering principles required to build it.**
 
 **PROJECT SENTINEL — DEVELOPMENT IN PROGRESS.**
+
+# PHASE LEGAL & ETHICAL FRAMEWORK 
+### CORE
+## LEGAL & ETHICAL FRAMEWORK
+
+SENTINEL is an independent educational software development project.
+
+The platform will operate within applicable Australian laws and relevant privacy, cybersecurity and intellectual property requirements.
+
+Development principles:
+
+1. Use publicly available, appropriately licensed or expressly authorised datasets.
+2. Never access restricted computer systems or information without permission.
+3. Do not develop unauthorised surveillance, interception or tracking capabilities.
+4. Apply data minimisation and appropriate information security.
+5. Maintain source attribution and document the provenance of collected information.
+6. Clearly distinguish verified information from machine-generated analysis and hypotheses.
+7. Do not use confidential, privileged or employment-related information.
+8. Ensure all cybersecurity testing takes place in authorised environments.
+
+SENTINEL is not affiliated with any Australian government agency or law enforcement organisation.
