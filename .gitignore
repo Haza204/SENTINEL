@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# SENTINEL local databases
+data/*.db
+data/*.sqlite
+data/*.sqlite3
